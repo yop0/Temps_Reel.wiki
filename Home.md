@@ -53,6 +53,8 @@ Remplir les correspondances en mettant :
 * Dossier local : `/chemin/vers/copie/locale/de/Temps_Reel/ProjetDeStijl_Groupe`
 * Dossier remote : `/root/.netbeans/remote/nom_du_dossier/ProjetDeStijl_Groupe`
 
+_Dans certains cas, il faut entrer deux correspondances : entrer les deux mêmes lignes._
+
 
 
 
