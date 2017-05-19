@@ -12,9 +12,9 @@ Cloner le dépot dans un dossier local :
 
 Si ce n'est pas déjà fait, configurer un compte `root` : 
 
-`$ sudo passwd`
+`$ sudo passwd root`
 
-Entrer le mot de passe `root. Il faut ensuite autoriser la connection SSH en superutilisateur : 
+Entrer le mot de passe `root`. Il faut ensuite autoriser la connection SSH en superutilisateur : 
 
 `$ sudo nano /etc/shh/ssh_config`, 
 
